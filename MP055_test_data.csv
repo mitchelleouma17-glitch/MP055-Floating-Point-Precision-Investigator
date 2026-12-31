@@ -1,0 +1,4 @@
+Experiment,Input1,Input2,Repetitions
+Repeated addition,0.1,,10000
+Subtraction,1.000000000000001,1.0,
+Money calculation,0.10,0.20,

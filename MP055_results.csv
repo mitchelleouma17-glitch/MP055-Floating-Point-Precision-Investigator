@@ -1,0 +1,24 @@
+
+Experiment:,Repeated addition
+Reference value:,1000.0
+
+Numeric type,Actual results,Absolute error,Relative error
+Float,1000.0000000001588,1.588205122970975935459136963E-10,1.588205122970975935459136963E-13
+Decimal,1000.0,0.0,0
+Fraction,1000,0,0
+
+Experiment:,Subtraction
+Reference value:,1E-15
+
+Numeric type,Actual results,Absolute error,Relative error
+Float,1.1102230246251565e-15,1.102230246251565404236316681E-16,0.1102230246251565404236316681
+Decimal,1E-15,0E-15,0
+Fraction,1/1000000000000000,0,0
+
+Experiment:,Money calculation
+Reference value:,0.30
+
+Numeric type,Actual results,Absolute error,Relative error
+Float,0.30000000000000004,4.440892098500626161694526672E-17,1.480297366166875387231508891E-16
+Decimal,0.30,0.00,0
+Fraction,3/10,0,0
